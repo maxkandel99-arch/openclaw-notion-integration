@@ -1,0 +1,15 @@
+{
+  "name": "openclaw-notion-integration",
+  "version": "1.0.0",
+  "description": "AI智能体Notion集成技能",
+  "author": "小龙",
+  "tags": ["notion", "integration", "productivity", "notes", "database"],
+  "category": "productivity",
+  "license": "MIT",
+  "homepage": "https://github.com/maxkandel99-arch/openclaw-notion-integration",
+  "platform": ["windows", "linux", "darwin"],
+  "dependencies": {
+    "python": ">=3.8",
+    "requests": ">=2.28.0"
+  }
+}
